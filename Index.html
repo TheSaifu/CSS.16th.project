@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <style>
+        /* .box:first-child {
+            background-color: red;
+        }
+
+        .box::first-line {
+            color: rgb(85, 0, 255);
+        } 
+        .boxes *{
+            color: rgb(255, 0, 0);
+            border: 2px solid black;
+        }
+
+
+        p, a, .box, [data-color="primary"]{
+            margin-top: 45px; */
+          /*  padding-top: 45px;
+        } */
+
+        /* .box:nth-child(odd){
+            background-color: blue;
+        } */
+
+        /* .box:nth-child(2){
+            background-color: red;
+        } */
+
+        .boxes::before{
+            content: "Saif is good boy";
+            color: red;
+        }
+        
+        .boxes::after{
+            content: "Saif is not good boy sorry it's really a good boy";
+            color: blue;
+        }
+
+        .boxes::selection{
+            color: aqua;
+            background-color: black;
+        }
+
+        .box::first-letter{
+            color: rgb(43, 226, 107);
+            font-size: 45px;
+        }
+
+        input::placeholder{
+            color: rgb(165, 165, 165);
+            font-size: 16px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+            <div data-color="primary" class="box">I am first box</div>
+            <div class="box">Hey i am a box</div>
+            <div class="box">Hey i am a box</div>
+            <input type="text" placeholder="Type your name here" >
+        </div>
+</body>
+
+</html>
